@@ -9,3 +9,6 @@
 * Multi-tenancy - possibly controlled through [ACL](http://mesos.apache.org/documentation/latest/authorization/)
 * Add Spark and Hadoop frameworks
 * Configure external_log_file or log_dir on Master nodes
+* Fix the following error - core@r105u07 ~/dsra-dcos/coreos/fleet $ fleetctl status docker-registry.service 
+Error running remote command: SSH_AUTH_SOCK environment variable is not set. Verify ssh-agent is running. See https://github.com/coreos/fleet/blob/master/Documentation/using-the-client.md for help.
+
