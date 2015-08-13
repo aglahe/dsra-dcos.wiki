@@ -5,8 +5,8 @@
 * Mesos Web UI - http://10.105.0.7:5050
 
 **Task List**
-* Persistent storage for HDFS - 
+* [Persistent volumes](http://mesos.apache.org/documentation/latest/persistent-volume/) for HDFS
 * [MESOS DNS](https://mesosphere.github.io/mesos-dns/)
-* Docker registry deployment on MESOS and associative storage -
-* Add Spark and Hadoop frameworks -
+* Docker registry deployment on MESOS and associative storage
 * Multi-tenancy - possibly controlled through [ACL](http://mesos.apache.org/documentation/latest/authorization/)
+* Add Spark and Hadoop frameworks
