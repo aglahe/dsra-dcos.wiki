@@ -8,3 +8,4 @@
 * Docker registry deployment on MESOS and associative storage
 * Multi-tenancy - possibly controlled through [ACL](http://mesos.apache.org/documentation/latest/authorization/)
 * Add Spark and Hadoop frameworks
+* Configure external_log_file or log_dir on Master nodes
