@@ -1,5 +1,3 @@
-**DSRA DCOS**
-
 **MESOS Interfaces**
 * Marathon - http://10.105.0.5:8080
 * Mesos Web UI - http://10.105.0.7:5050
