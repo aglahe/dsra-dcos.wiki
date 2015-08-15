@@ -48,10 +48,3 @@ A private docker-hub exists on the MESOS CLUSTER at 10.105.0.1
     mesos-slave@8.service	1375b4c	launched	launched	766f4357.../10.105.0.25
 
 
-
-mesos-slave@9.service	1375b4c	launched	launched	865a9248.../10.105.0.31
-zookeeper1.service	89212c9	launched	launched	077dc9f0.../10.105.0.1
-zookeeper2.service	b38ac4c	launched	launched	e19bc735.../10.105.0.3
-zookeeper3.service	5e47bdf	launched	launched	4b46525d.../10.105.0.5
-zookeeper4.service	c59a530	launched	launched	905865d6.../10.105.0.7
-zookeeper5.service	47376b1	launched	launched	c25af7dd.../10.105.0.9
