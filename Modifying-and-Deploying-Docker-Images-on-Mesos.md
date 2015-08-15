@@ -20,9 +20,5 @@ And it will show up in your local registry
 
     REPOSITORY                               TAG                     IMAGE ID            CREATED             VIRTUAL SIZE
     dsra/mesos-dns                           latest                  2b613271f50e        40 minutes ago      220.6 MB
-    registry                                 2                       2f1ef7702586        35 hours ago        220.6 MB
-    mesosphere/marathon                      latest                  4f55a1b643e0        3 days ago          989.3 MB
-    mesosphere/mesos-master                  0.23.0-1.0.ubuntu1404   1c31104129d2        2 weeks ago         512.5 MB
-    mesosphere/mesos-dns                     latest                  f91918b00a57        3 months ago        220.6 MB
     endocode/zookeeper                       latest                  d4acf98772f0        5 months ago        359.8 MB
     garland/mesosphere-docker-mesos-master   latest                  840f521d53f4        7 months ago        637.1 MB
