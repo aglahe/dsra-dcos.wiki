@@ -23,7 +23,7 @@ And it will show up in your local registry
     endocode/zookeeper                       latest                  d4acf98772f0        5 months ago        359.8 MB
     garland/mesosphere-docker-mesos-master   latest                  840f521d53f4        7 months ago        637.1 MB
 
-A private docker-hub exists on the MESOS CLUSTER at 10.105.0.1
+A private docker-hub is deployed on the MESOS cluster at 10.105.0.1:
 
     core@r105u07 ~ $ fleetctl list-unit-files
     UNIT			HASH	DSTATE		STATE		TARGET
