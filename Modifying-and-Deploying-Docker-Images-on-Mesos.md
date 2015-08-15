@@ -16,6 +16,8 @@ Then you run the following command from the same directory as Dockerfile.
 
 And it will show up in your local registry
 
+    core@r105u01 ~/dsra-dcos/docker/mesos-dns $ docker images
+
     REPOSITORY                               TAG                     IMAGE ID            CREATED             VIRTUAL SIZE
     dsra/mesos-dns                           latest                  2b613271f50e        40 minutes ago      220.6 MB
     registry                                 2                       2f1ef7702586        35 hours ago        220.6 MB
