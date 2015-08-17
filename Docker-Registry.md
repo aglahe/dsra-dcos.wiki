@@ -71,7 +71,7 @@ While you can allow users to submit docker imagese to an unsecure registry, it r
 too much aditional configuration on the client side to be useful. We are securing the 
 DSRA docker registry using self-signed certificates. Here is the process to create them.
 
-![Self-Signed Cert Process][images/docker-registry-self-signed-certs.png]
+![Self-Signed Cert Process](images/docker-registry-self-signed-certs.png)
 
 
 
