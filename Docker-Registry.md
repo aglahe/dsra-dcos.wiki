@@ -1,3 +1,5 @@
+### Purpose
+
 To support DSRA docker deployments, a docker registry has been 
 [deployed](https://docs.docker.com/registry/deploying/)
 on the DSRA Master server (10.105.255.250)
@@ -21,7 +23,7 @@ sudo apt-get install curl
 curl -sSL https://get.docker.com/ | sh
 ````
 
-### Confirm docker installation
+### Confirm Docker Installation
 ````
 mparker@master:~$ sudo docker run hello-world
 
@@ -74,6 +76,72 @@ Here is the process used to create them:
 
 ![Self-Signed Cert Process](images/docker-registry-self-signed-certs.png)
 
+### Adding Users to Registry's HTPASSWD File
+
+We use basic authentication to secure the docker registry. The password file is stored in /var/opt/docker/auth.
+We create a password file with one entry for the user "mparker", with password "XXXXXX".
+
+````
+docker run --entrypoint htpasswd registry:2 -Bbn mparker XXXXXX > auth/htpasswd
+
+mparker@master:/var/opt/docker/auth$ docker run --entrypoint htpasswd registry:2 -Bbn mparker XXXXXX > htpasswd
+
+Unable to find image 'registry:2' locally
+2: Pulling from library/registry
+6071b4945dcf: Pulling fs layer
+5bff21ba5409: Pulling fs layer
+e5855facec0b: Pulling fs layer
+8251da35e7a7: Pulling fs layer
+2d449bb18c75: Pulling fs layer
+a5f051f1f664: Pulling fs layer
+db95df628950: Pulling fs layer
+4f780ec6d926: Pulling fs layer
+8703b7c675b1: Pulling fs layer
+97cf055388e0: Pulling fs layer
+2f1ef7702586: Pulling fs layer
+2f1ef7702586: Pulling fs layer
+2f1ef7702586: Layer already being pulled by another client. Waiting.
+97cf055388e0: Verifying Checksum
+97cf055388e0: Download complete
+2f1ef7702586: Verifying Checksum
+2f1ef7702586: Download complete
+8703b7c675b1: Verifying Checksum
+8703b7c675b1: Download complete
+8251da35e7a7: Verifying Checksum
+8251da35e7a7: Download complete
+4f780ec6d926: Verifying Checksum
+4f780ec6d926: Download complete
+db95df628950: Verifying Checksum
+db95df628950: Download complete
+e5855facec0b: Verifying Checksum
+e5855facec0b: Download complete
+5bff21ba5409: Verifying Checksum
+5bff21ba5409: Download complete
+2d449bb18c75: Verifying Checksum
+2d449bb18c75: Download complete
+a5f051f1f664: Verifying Checksum
+a5f051f1f664: Download complete
+6071b4945dcf: Verifying Checksum
+6071b4945dcf: Download complete
+6071b4945dcf: Pull complete
+5bff21ba5409: Pull complete
+e5855facec0b: Pull complete
+8251da35e7a7: Pull complete
+2d449bb18c75: Pull complete
+a5f051f1f664: Pull complete
+db95df628950: Pull complete
+4f780ec6d926: Pull complete
+8703b7c675b1: Pull complete
+97cf055388e0: Pull complete
+2f1ef7702586: Download complete
+2f1ef7702586: Pull complete
+2f1ef7702586: Already exists
+library/registry:2: The image you are pulling has been verified. Important: image verification is a tech preview feature and should not be relied on to provide security.
+Digest: sha256:51303fea21187466ee786ee6291fc15967ff9a24c9943154a64a82a63ddf3594
+Status: Downloaded newer image for registry:2
+
+````
+
 ### Starting the Docker Registry
 
 Start the docker registry using the following command:
@@ -89,6 +157,7 @@ docker run -d -p 5000:5000 --restart always --name docker-registry \
   -v /var/opt/docker/registry:/var/lib/registry \
   registry:2
 ````
+
 
 
 
