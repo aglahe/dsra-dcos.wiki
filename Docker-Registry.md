@@ -2,7 +2,7 @@ To support DSRA docker deployments, a docker registry has been
 [deployed](https://docs.docker.com/registry/deploying/)
 on the DSRA Master server (10.105.255.250)
 
-## Installation
+### Installation
 
 * Since we're running Ubuntu Trusty 14.04, there are no pre-instalation requierments.
 * Created a docker group for installation purposes and to link to user accounts to simplify usage.
@@ -12,7 +12,7 @@ groupadd docker
 usermod -aG docker [username]
 ````
 
-## Download and Install Docker
+### Download and Install Docker
 
 Followed docker.com [directions](https://docs.docker.com/installation/ubuntulinux/).
 
@@ -21,7 +21,7 @@ sudo apt-get install curl
 curl -sSL https://get.docker.com/ | sh
 ````
 
-## Confirm docker installation
+### Confirm docker installation
 ````
 mparker@master:~$ sudo docker run hello-world
 
@@ -55,17 +55,17 @@ For more examples and ideas, visit:
 
 ````
 
-## Start-Up Service
+### Start-Up Service
 
 Since we are using Ubuntu 14.04, docker registers itselfs as a recurring service at start-up.
 
 
-## Image Storage
+### Image Storage
 
 Docker images will be stored at /opt/docker/registry and the security certs will be
 located at /opt/docker/certs
 
-## Creating Security Certificates
+### Creating Security Certificates
 
 While you can allow users to submit docker imagese to an unsecure registry, it requires
 too much aditional configuration on the client side to be useful. We are securing the 
