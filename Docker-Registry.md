@@ -158,10 +158,6 @@ docker run -d -p 5000:5000 --restart always --name docker-registry \
   registry:2
 ````
 
+### References
 
-
-
-
-
-
-
+1. Running Secured Docker Registry 2.0. April 28, 2015. [http://container-solutions.com/running-secured-docker-registry-2-0/](http://container-solutions.com/running-secured-docker-registry-2-0/).
