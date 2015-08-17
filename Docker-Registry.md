@@ -1,6 +1,6 @@
 To support DSRA docker deployments, a docker registry is installed on the DSRA Master server (10.105.255.250)
 
-# Installation
+## Installation
 
 * Since we're running Ubuntu Trusty 14.04, there are no pre-instalation requierments.
 * Created a docker group for installation purposes and to link to user accounts to simplify usage.
@@ -10,12 +10,12 @@ groupadd docker
 usermod -aG docker [username]
 ````
 
-# Download and install docker
+## Download and install docker
 ````
 sudo apt-get install curl
 curl -sSL https://get.docker.com/ | sh
 ````
-# Confirm docker installation
+## Confirm docker installation
 ````
 sudo docker run hello-world
 ````
@@ -50,6 +50,9 @@ For more examples and ideas, visit:
  https://docs.docker.com/userguide/
 
 ```
+
+## Start-Up Service
+Since we are using Ubuntu 14.04, docker registers itselfs as a recurring service at start-up.
 
 
 
