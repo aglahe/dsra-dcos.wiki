@@ -65,13 +65,30 @@ Since we are using Ubuntu 14.04, docker registers itselfs as a recurring service
 Docker images will be stored at /opt/docker/registry and the security certs will be
 located at /opt/docker/certs
 
-### Creating Security Certificates
+### Generating Security Certificates
 
-While you can allow users to submit docker imagese to an unsecure registry, it requires
-too much aditional configuration on the client side to be useful. We are securing the 
-DSRA docker registry using self-signed certificates. Here is the process to create them.
+We are securing the DSRA docker registry using self-signed certificates. It will
+require some configuration on the client side to use it.
+
+Here is the process used to create them:
 
 ![Self-Signed Cert Process](images/docker-registry-self-signed-certs.png)
+
+### Starting the Docker Registry
+
+Start the docker registry using the following command:
+
+````
+docker run -d -p 5000:5000 --restart always --name docker-registry \
+  -v /var/opt/docker/auth:/auth \
+  -e "REGISTRY_AUTH_HTPASSWD_REALM=Registry Realm" \
+  -e REGISTRY_AUTH_HTPASSWD_PATH=/auth/htpasswd \
+  -v /var/opt/docker/certs:/certs \
+  -e REGISTRY_HTTP_TLS_CERTIFICATE=/certs/domain.crt \
+  -e REGISTRY_HTTP_TLS_KEY=/certs/domain.key \
+  -v /var/opt/docker/registry:/var/lib/registry \
+  registry:2
+````
 
 
 
