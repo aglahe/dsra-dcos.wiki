@@ -12,7 +12,7 @@ groupadd docker
 usermod -aG docker [username]
 ````
 
-## Download and install docker
+## Download and Install Docker
 
 Followed docker.com [directions](https://docs.docker.com/installation/ubuntulinux/).
 
@@ -20,11 +20,8 @@ Followed docker.com [directions](https://docs.docker.com/installation/ubuntulinu
 sudo apt-get install curl
 curl -sSL https://get.docker.com/ | sh
 ````
+
 ## Confirm docker installation
-````
-
-sudo docker run hello-world
-
 ````
 mparker@master:~$ sudo docker run hello-world
 
