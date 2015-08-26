@@ -62,10 +62,13 @@ For more examples and ideas, visit:
 Since we are using Ubuntu 14.04, docker registers itselfs as a recurring service at start-up.
 
 
-### Image Storage
+### Configuration Files and Data Storage
 
-Docker images will be stored at /opt/docker/registry and the security certs will be
-located at /opt/docker/certs
+The configuration files and data storage will be placed under /opt/registry:
+
+/auth - contains encrypted user authentication user name and paswords
+/certs - contain the public and private keys 
+/data - docker image storage location 
 
 ### Generating Security Certificates
 
@@ -76,17 +79,38 @@ Here is the process used to create them:
 
 ![Self-Signed Cert Process](images/docker-registry-self-signed-certs.png)
 
-### Adding Users to Registry's HTPASSWD File
+#### Installing the Security Certificates
+
+The domain.crt file needs to be registred on the docker sever and with any clients wishing to interact with the docker registry.
+
+On the host side, the file must regsitryed with docker. Copy the cert to /etc/docker/certs.d/hub.dsra.local:5000/ca.crt.
+
+Also the cert must be installed on the host
+
+`````
+sudo cp domain.crt /etc/ssl/certs
+sudo cp domain.key /etc/ssl/private
+````
+
+Restart docker
+
+#### Client Side
+
+On the client side, the file must be copid to /etc/hosts/cert.d/hub.dsra.local:5000/ca.crt. Resart docker.
+
+Restart docker
+
+### Configuring Registry Username and Passwords
 
 We use basic authentication to secure the docker registry. The password file is stored in /var/opt/docker/auth.
 We create a password file with one entry for the user "mparker", with password "XXXXXX".
 
 ````
-docker run --entrypoint htpasswd registry:2 -Bbn mparker XXXXXX > auth/htpasswd
+docker run --entrypoint htpasswd registry:2.1.1 -Bbn mparker [PASSWORD] >> auth/htpasswd
 
-mparker@master:/var/opt/docker/auth$ docker run --entrypoint htpasswd registry:2 -Bbn mparker XXXXXX > htpasswd
+mparker@master:/var/opt/docker/auth$ docker run --entrypoint htpasswd registry:2.1.1 -Bbn mparker XXXXXX > htpasswd
 
-Unable to find image 'registry:2' locally
+Unable to find image 'registry:2.1.1' locally
 2: Pulling from library/registry
 6071b4945dcf: Pulling fs layer
 5bff21ba5409: Pulling fs layer
@@ -141,23 +165,47 @@ Digest: sha256:51303fea21187466ee786ee6291fc15967ff9a24c9943154a64a82a63ddf3594
 Status: Downloaded newer image for registry:2
 
 ````
+### Registry Configuration File
+
+````
+version: 0.1
+log:
+  level: debug
+
+storage:
+  filesystem:
+    rootdirectory: /data
+
+http:
+   addr: 10.105.255.249:5000
+   net: tcp
+   secret: askdravherqp305u235lkadjfalsdjkfsasdfasdf  
+   tls:
+      certificate: /certs/domain.crt
+      key: /certs/domain.key
+   debug:
+     addr: 10.105.255.249:5001
+
+auth:
+   htpasswd:
+      realm: basic-realm
+      path: /auth/htpasswd
+````
 
 ### Starting the Docker Registry
 
-Start the docker registry using the following command:
+Start the docker registry using the following command from the /var/opt/docker directory:
 
 ````
-docker run -d -p 5000:5000 --restart always --name docker-registry \
-  -v /var/opt/docker/auth:/auth \
-  -e "REGISTRY_AUTH_HTPASSWD_REALM=Registry Realm" \
-  -e REGISTRY_AUTH_HTPASSWD_PATH=/auth/htpasswd \
-  -v /var/opt/docker/certs:/certs \
-  -e REGISTRY_HTTP_TLS_CERTIFICATE=/certs/domain.crt \
-  -e REGISTRY_HTTP_TLS_KEY=/certs/domain.key \
-  -v /var/opt/docker/registry:/var/lib/registry \
-  registry:2
+docker run -d -t -i --net=host --name registry 
+   -v /opt/registry/registry_config.yml:/etc/docker/registry/config.yml 
+   -v /opt/registry/auth:/auth 
+   -v /opt/registry/certs:/certs 
+   -v /opt/registry:/var/lib/docker 
+   registry:2.1.1
 ````
 
 ### References
 
 1. Running Secured Docker Registry 2.0. April 28, 2015. [http://container-solutions.com/running-secured-docker-registry-2-0/](http://container-solutions.com/running-secured-docker-registry-2-0/).
+2. Deploying a Registry Server. [https://docs.docker.com/registry/deploying/](https://docs.docker.com/registry/deploying/).
