@@ -1,9 +1,10 @@
-## Using Docker Registry
-
+A private docker registry was established to store docker images for deployment onto the Mesos 
+using Marathon on the internal network. This registry is also available to performers.
 
 ### Credentials
 
 Prior to using the registry, a user account needs to be created for you on the registry server.
+Please contact the DSRA administrators to setup an account.
 
 ### Certificate Installation
 
