@@ -25,6 +25,9 @@ Here
 we walk through the process of configuring the Spark 
 client to 
 
+
+![Figure 0](./spark/spark-mesos-dispatcher.png)s
+
 Once the Spark job is submitted through Spark Submit,
 the Spark Dispatcher allocates tasks on mesos. Figure 1
 depicts the Mesos UI tracking the Spark Job's processing.
