@@ -1,7 +1,7 @@
 [Overview](Home.md)
 
 * Client
-* [Spark](Using-Spark.md)
+* [Spark](Using-Spark,"Spark")
 * Marathon
 * Mesos UI
 * Private Docker Registry
