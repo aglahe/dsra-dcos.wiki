@@ -1,7 +1,7 @@
 [[Overview|Home.md]]
 
 * Client
-* [[Spark|Using-Spark.md]]
+* [[Spark|https://github.com/aglahe/dsra-dcos/wiki/Using-Spark]]
 * Marathon
 * Mesos UI
 * Private Docker Registry
