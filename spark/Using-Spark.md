@@ -31,12 +31,12 @@ depicts the Mesos UI tracking the Spark Job's processing.
 
 ![Figure 1](./spark/spark1.png)
 
-![Figure 2](spark2.png)
+![Figure 2](./spark/spark2.png)
 
-![Figure 3](spark3.png)
+![Figure 3](./spark/spark3.png)
 
-![Figure 4](spark4.png)
+![Figure 4](./spark/spark4.png)
 
-![Figure 5](spark5.png)
+![Figure 5](./spark/spark5.png)
 
-![Figure 6](spark6.png)
+![Figure 6](./spark/spark6.png)
