@@ -32,7 +32,7 @@ which can be seen as ready to accept cluster tasking
 in the frameworks page of the Mesos UI as seen in
 Figure 1 below.
 
-![Figure 1](./spark/spark-mesos-dispatcher.png, "Figure 1")
+![Figure 1](./spark/spark-mesos-dispatcher.png)
 
 Once the Spark job is submitted through Spark Submit,
 the Spark Dispatcher allocates tasks on mesos. Figure 1
@@ -40,12 +40,19 @@ depicts the Mesos UI tracking the Spark Job's processing.
 
 ![Figure 2](./spark/spark1.png)
 
+
+
 ![Figure 3](./spark/spark2.png)
+
 
 ![Figure 4](./spark/spark3.png)
 
+
 ![Figure 5](./spark/spark4.png)
 
+
 ![Figure 6](./spark/spark5.png)
+
+
 
 ![Figure 6](./spark/spark6.png)
