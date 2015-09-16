@@ -4,7 +4,7 @@
 * [[Spark|https://github.com/aglahe/dsra-dcos/wiki/Using-Spark]]
 * Marathon
 * Mesos UI
-* Private Docker Registry
+* [[Private Docker Registry|https://github.com/aglahe/dsra-dcos/wiki/Docker-Registry-Usage]]
 
 Admin
 
