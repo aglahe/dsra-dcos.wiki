@@ -8,6 +8,6 @@
 
 Admin
 
-* [Docker Registry Installation](Docker-Registry-Installation.md).
+* [Docker Registry Installation](https://github.com/aglahe/dsra-dcos/wiki/Docker-Registry-Installation).
 * [Modifying and Deploying Docker Images on Mesos](Modifying-and-Deploying-Docker-Images-on-Mesos.md)
 
