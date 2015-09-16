@@ -29,7 +29,7 @@ Once the Spark job is submitted through Spark Submit,
 the Spark Dispatcher allocates tasks on mesos. Figure 1
 depicts the Mesos UI tracking the Spark Job's processing.
 
-![Figure 1](/spark1.png)
+![Figure 1](/spark/spark1.png)
 
 ![Figure 2](spark2.png)
 
