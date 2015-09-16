@@ -2,4 +2,4 @@
 # Interacting with DSRA
 
 
-![](./images/user-system-overview.png)
+![](images/user-system-overview.png)
