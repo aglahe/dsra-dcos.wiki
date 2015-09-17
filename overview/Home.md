@@ -11,6 +11,6 @@ The system provides three primary ways of interacting with the system: Marathon,
 
 ### Docker
 
-![Image](/wiki/overview/system-overview.png "System Overview")
+![](./overview/system-overview.png "System Overview")
 
 How about some additional text.
