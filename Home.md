@@ -25,16 +25,3 @@ This new system was build around the following set of general requirements disti
 ### Goals
 
 Eventually, the goal of the new architecture is to consolidate the existing cloud infrastructure (CPUs, GPUs, storage, memory, etc.) into one large computing environment and move away multiple from static clouds at an unclassified level. Mesos will allow performers to concurrently spin-up distributed computing frameworks (i.e. Spark, Yarn, MPI, etc), complete the computing tasks, and tear them down on the fly. By consolidating the infrastructure, DARPA performers will be able to take advantage of the computing resources as one large cloud, while protecting access to sensitive data and applications.
-
-### Interacting with DSRA
-
-The system provides three primary ways of interacting with the system: Marathon, Mesos UI, and Docker. We have prepared a client that works with either Vagrant or Docker 1.8.
-
-### Vagrant
-
-
-### Docker
-
-![](./overview/system-overview.png "System Overview")
-
-How about some additional text.
