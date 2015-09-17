@@ -1,7 +1,11 @@
 
 ### About DSRA
 
-Data Science Research Architecture (DSRA), Data Center OS, is an implementation of Apache Mesos provided for performers to use existing distributed computing frameworks, build their own distributed processing frameworks within the Mesos architecture, or deploy custom Docker applications into the cloud using Marathon. Docker embodies functionality similar to OpenStack. This new system was build around the following set of general requirements distilled from DEVOPS operations and performer capability requests:
+Data Science Research Architecture (DSRA), Data Center OS, is an implementation of Apache Mesos provided for performers to use existing distributed computing frameworks, build their own distributed processing frameworks within the Mesos architecture, or deploy custom Docker applications into the cloud using Marathon. Docker embodies functionality similar to OpenStack.
+
+### Requirements
+
+This new system was build around the following set of general requirements distilled from DEVOPS operations and performer capability requests:
 
 1. Improve hardware resource utilization 
     - Migrate from static to dynamic hardware resource allocation
