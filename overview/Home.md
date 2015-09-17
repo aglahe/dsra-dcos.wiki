@@ -3,19 +3,19 @@
 
 Data Science Research Architecture (DSRA), Data Center OS, is an implementation of Apache Mesos provided for performers to use existing distributed computing frameworks, build their own distributed processing frameworks within the Mesos architecture, or deploy custom Docker applications into the cloud using Marathon. Docker embodies functionality similar to OpenStack. This new system was build around the following set of general requirements distilled from DEVOPS operations and performer capability requests:
 
-+ Improve hardware resource utilization 
-    - Migrate from static to dynamic hardware resource allocation
-    - Elastic infrastructure
-    - Dynamic GPU utilization alternative to PCI pass-through
-+ Manage heterogeneous frameworks and standalone applications
-+ Performers utilize containerized applications (i.e. docker)
-+ Maximize support for performer’s tools and development languages
+1. Improve hardware resource utilization 
+    a. Migrate from static to dynamic hardware resource allocation
+    b. Elastic infrastructure
+    c. Dynamic GPU utilization alternative to PCI pass-through
+2. Manage heterogeneous frameworks and standalone applications
+3. Performers utilize containerized applications (i.e. docker)
+4. Maximize support for performer’s tools and development languages
     - Hadoop, Spark, Julia, MPI, RHadoop, MongoDB, Java, Python, C++
     - Scalable & fault tolerant
-+ User self-service tools & API access
-+ Security & multi-tenancy
-+ Resource management in public clouds (i.e. Amazon, RackSpace, etc)
-+ Update framework independent of applications with no downtime
+5. User self-service tools & API access
+6. Security & multi-tenancy
+7. Resource management in public clouds (i.e. Amazon, RackSpace, etc)
+8. Update framework independent of applications with no downtime
 
 
 Eventually, the goal of the new architecture is to consolidate the existing cloud infrastructure (CPUs, GPUs, storage, memory, etc.) into one large computing environment and move away multiple from static clouds at an unclassified level. Mesos will allow performers to concurrently spin-up distributed computing frameworks (i.e. Spark, Yarn, MPI, etc), complete the computing tasks, and tear them down on the fly. By consolidating the infrastructure, DARPA performers will be able to take advantage of the computing resources as one large cloud, while protecting access to sensitive data and applications.
