@@ -11,6 +11,6 @@ The system provides three primary ways of interacting with the system: Marathon,
 
 ### Docker
 
-[[Image|/overview/system-overview.png]]
+![[Image|/overview/system-overview.png]]
 
 How about some additional text.
