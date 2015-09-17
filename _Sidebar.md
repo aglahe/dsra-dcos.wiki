@@ -1,5 +1,4 @@
 [[Overview|https://github.com/aglahe/dsra-dcos/wiki]]
-
 * [[DSRA Client|https://github.com/aglahe/dsra-dcos/wiki/DSRA-Client]]
 * Marathon
 * Mesos UI
