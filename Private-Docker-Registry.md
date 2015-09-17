@@ -30,7 +30,7 @@ Docker 2 Registry supports a search service. Currently, this is not available an
 
 ### Building and Tagging Images
 
-Images are created using a Dockerfile, which contains a series of ![docker specific commands](https://docs.docker.com/reference/builder/) to build the image. A primary feature of Docker allows the builder to extend existing images found in public registries, like DockerHub.com. Once a file has been customized, the builder can run the following command to build the image detailed in a Dockerfile in the current directory and tag the image for storage in the private registry.
+Images are created using a Dockerfile, which contains a series of [[docker specific commands|https://docs.docker.com/reference/builder/]] to build the image. A primary feature of Docker allows the builder to extend existing images found in public registries, like DockerHub.com. Once a file has been customized, the builder can run the following command to build the image detailed in a Dockerfile in the current directory and tag the image for storage in the private registry.
 
 ````
     docker build -t hub.dsra.local:5000/[name] .
