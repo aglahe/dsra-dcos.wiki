@@ -25,6 +25,29 @@ email: [blank]
 
 The server should respond with a successful login attempt.
 
+### Search Registry
 
+Docker 2 Registry supports a search service. Currently, this is not available and being addressed by system administrators.
+
+### Building and Tagging Images
+
+Images can be created using a Dockerfile, which contains a series of statements to build the image. A primary feature of Docker allows the builder to extend existing images found in public registries, like DockerHub.com. Once a file has been customized, the builder can run the following command to build the image detailed in a Dockerfile in the current directory and tag the image for storage in the private registry.
+
+````
+    docker build -t hub.dsra.local:5000/[name] .
+````
+
+Once compiled, the builder can see the image stored in the local registry by running the following command:
+
+````
+   docker images
+````
+
+### Saving Images to the Registry
+
+Once the image has been tagged, 
+
+
+### Pulling Images using Marathon
 
 
