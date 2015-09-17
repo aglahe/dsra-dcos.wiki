@@ -1,4 +1,4 @@
-[[Overview|Home.md]]
+[[Overview|https://github.com/aglahe/dsra-dcos/wiki]]
 
 * Client
 * [[Spark|https://github.com/aglahe/dsra-dcos/wiki/Using-Spark]]
