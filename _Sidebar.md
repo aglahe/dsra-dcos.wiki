@@ -4,6 +4,6 @@
 * Mesos UI
 * [[Private Docker Registry|https://github.com/aglahe/dsra-dcos/wiki/Private-Docker-Registry]]
 
-Supported Frameworks
+[[Supported Frameworks|https://github.com/aglahe/dsra-dcos/wiki/Supported-Frameworks]]
 * [[Spark|https://github.com/aglahe/dsra-dcos/wiki/Using-Spark]]
 
