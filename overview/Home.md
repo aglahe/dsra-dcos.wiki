@@ -14,12 +14,13 @@ This new system was build around the following set of general requirements disti
 2. Manage heterogeneous frameworks and standalone applications
 3. Performers utilize containerized applications (i.e. docker)
 4. Maximize support for performer’s tools and development languages
-    - Hadoop, Spark, Julia, MPI, RHadoop, MongoDB, Java, Python, C++
-    - Scalable & fault tolerant
-5. User self-service tools & API access
-6. Security & multi-tenancy
-7. Resource management in public clouds (i.e. Amazon, RackSpace, etc)
-8. Update framework independent of applications with no downtime
+    - Hadoop, Spark, Julia, MPI, RHadoop, MongoDB
+    - Java, Python, C++
+5. Scalable & fault tolerant
+6. User self-service tools & API access
+7. Security & multi-tenancy
+8. Resource management in public clouds (i.e. Amazon, RackSpace, etc)
+9. Update framework independent of applications with no downtime
 
 ### Goals
 
