@@ -1,6 +1,6 @@
 [[Overview|https://github.com/aglahe/dsra-dcos/wiki]]
 
-* User Client
+* [[User Client|https://github.com/aglahe/dsra-dcos/wiki/User-Client]]
 * [[Spark|https://github.com/aglahe/dsra-dcos/wiki/Using-Spark]]
 * Marathon
 * Mesos UI
