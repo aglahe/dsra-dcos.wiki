@@ -4,7 +4,7 @@ using Marathon on the internal network. This registry is also available to perfo
 ### Credentials
 
 Prior to using the registry, a user account needs to be created for you on the registry server.
-Please contact the DSRA administrators to setup an account.
+Please contact DSRA administrators to setup an account.
 
 ### Certificate Installation
 
