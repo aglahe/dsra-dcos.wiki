@@ -1,6 +1,6 @@
 [[Overview|https://github.com/aglahe/dsra-dcos/wiki]]
 
-* Vagrant/Docker Client
+* User Client
 * [[Spark|https://github.com/aglahe/dsra-dcos/wiki/Using-Spark]]
 * Marathon
 * Mesos UI
