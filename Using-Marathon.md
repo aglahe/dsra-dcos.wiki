@@ -23,8 +23,6 @@ Marathon provides a basic interface to deploy simple applications or run command
 
 To deploy a basic Python web server in Marathon, modify your parameters to mirror the following instance:
 
-
-
 ### Docker Deployment Example
 
 
