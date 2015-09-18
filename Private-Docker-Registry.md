@@ -55,3 +55,10 @@ Once the image has been tagged, the image can be pushed to the registry.
 
 Once the images are stored in private registry, they can be deployed to the system using Marathon. Please see the [[Marathon|https://github.com/aglahe/dsra-dcos/wiki/Using-Marathon]] guide for an example.
 
+### Logging Out
+
+If for some reason you are having trouble access other repositories, please ensure you logged out of the private registry.
+
+```
+docker logout
+``` 
