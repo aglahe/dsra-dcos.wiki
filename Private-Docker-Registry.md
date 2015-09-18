@@ -43,7 +43,7 @@ Once compiled, the builder can see the image stored in the local registry by run
 ````
 This will show the image names with their associated identification numbers plus some other information.
 
-### Storing Images in the Private Registry
+### Storing Docker Images in the Private Registry
 
 Once the image has been tagged, the image can be pushed to the registry.
 
@@ -51,7 +51,7 @@ Once the image has been tagged, the image can be pushed to the registry.
   docker push hub.dsra.local:5000/[tag name]
 ```
 
-### Deploying Images using Marathon
+### Deploying Docker Images on Marathon
 
 Once the images are stored in private registry, they can be deployed to the system using Marathon. Please see the [[Marathon|https://github.com/aglahe/dsra-dcos/wiki/Using-Marathon]] guide for an example.
 
