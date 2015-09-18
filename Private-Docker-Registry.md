@@ -41,12 +41,15 @@ Once compiled, the builder can see the image stored in the local registry by run
 ````
    docker images
 ````
+This will show the image names with their associated identification numbers plus some other information.
 
-### Saving Images to the Registry
+### Storing Images in the Registry
 
-Once the image has been tagged, 
+Once the image has been tagged, the image can be pushed to the registry.
 
 
-### Pulling Images using Marathon
+
+
+### Deploying Images using Marathon
 
 
