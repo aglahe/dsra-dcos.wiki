@@ -4,10 +4,10 @@ The system provides three primary ways of interacting with the system: Marathon,
 
 ![](./overview/system-overview.png "System Overview")
 
-### Vagrant
-
 
 ### Docker
+
+### Vagrant
 
 
 How about some additional text.
