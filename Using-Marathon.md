@@ -1,5 +1,3 @@
-### Using Marathon
-
 Once connected to the cluster through the DSRA VPN, Marathon is accessible through the browser using by typing 
 
 ```
