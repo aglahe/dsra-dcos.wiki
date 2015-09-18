@@ -17,6 +17,8 @@ The web interface provides a simple mechanism to deploy docker applications or r
   
 ### Simple Deployment Example
   
+Marathon provides a basic interface to deploy simple applications. Users specify the id, number of CPUs, megabytes of memory to consume, disk space, etc. Currently, there is basically no limit (except the limits of the machine) as to how large you can make it.
+                                                                                                                                                                                                                
 ![Figure 3](./marathon/marathon2.png)
 
 ### Docker Deployment Example
