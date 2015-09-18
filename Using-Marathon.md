@@ -1,3 +1,4 @@
+Marathon is used  to deploy long running process
 Once connected to the cluster through the DSRA VPN, Marathon is accessible through the browser using by typing 
 
 ```
@@ -6,6 +7,7 @@ marathon/
 in the browser address bar (see Figure 1). DNS will redirect your browser to the Marathon interface.
 
 ![Figure 1](./marathon/marathon0.png)
+<center>Figure1</center>
 
 The Marathon interface should be displayed and detail an applications it's currently managing (see Figure 2).
 
