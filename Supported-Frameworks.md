@@ -13,4 +13,6 @@ The following frameworks are currently supported on the DSRA Mesos cluster
 ### References
 
 1. Mesos Java API Tutorial - [[http://blog.zillabyte.com/2015/02/09/writing-mesos-framework-java/|http://blog.zillabyte.com/2015/02/09/writing-mesos-framework-java/]]
+2. How to Write Your Own Apache Mesos Framework - [[https://www.opencredo.com/2015/02/16/write-mesos-framework/|https://www.opencredo.com/2015/02/16/write-mesos-framework/]]
+
 
