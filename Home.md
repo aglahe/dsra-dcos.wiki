@@ -7,7 +7,7 @@ Data Science Research Architecture (DSRA), Data Center OS, is an implementation 
 
 ### Requirements
 
-This new system was built around the following set of general requirements distilled from DEVOPS operations and performer capability requests:
+This new system was built around the following set of general requirements distilled from DEVOPS operations and performer capability requests approximately over the past year:
 
 1. Improve hardware resource utilization 
     - Migrate from static to dynamic hardware resource allocation
