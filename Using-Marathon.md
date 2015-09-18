@@ -5,7 +5,7 @@ Once connected to the cluster through the DSRA VPN, Marathon is accessible throu
 ```
 marathon/
 ```
-in the browser address bar (see Figure 1).
+in the browser address bar (see Figure 1). DNS will redirect your browser to the Marathon interface.
 
 ![Figure 1](./marathon/marathon0.png)
 
@@ -14,9 +14,9 @@ The Marathon interface should be displayed and detail an applications it's curre
 ![Figure 2](./marathon/marathon1.png)
 
 The web interface provides a simple mechanism to deploy docker applications or run simple commands across the entire cluster. For more advanced deployments, Marathon provides a REST API that performers can use to interact with the system.
-
+  
 ### Simple Deployment Example
-
+  
 
 ### Docker Deployment Example
 
