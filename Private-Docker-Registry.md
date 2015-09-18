@@ -53,5 +53,5 @@ Once the image has been tagged, the image can be pushed to the registry.
 
 ### Deploying Images using Marathon
 
-Once the images are stored in private registry, they can be deployed to the system using Marathon. Please see the [[Marathon|Using-Marathon.md]] guide for an example.
+Once the images are stored in private registry, they can be deployed to the system using Marathon. Please see the [[Marathon|https://github.com/aglahe/dsra-dcos/wiki/Using-Marathon]] guide for an example.
 
