@@ -17,7 +17,7 @@ The web interface provides a simple mechanism to deploy docker applications or r
   
 ### Simple Deployment Example
   
-![Figure 3](./marathon/marathon3.png)
+![Figure 3](./marathon/marathon2.png)
 
 ### Docker Deployment Example
 
