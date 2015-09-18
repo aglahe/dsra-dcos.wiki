@@ -8,5 +8,9 @@ The following frameworks are currently supported on the DSRA Mesos cluster
 |  ![](./frameworks/spark-logo-100.png) | Apache Spark is a fast and general-purpose cluster computing system. It provides high-level APIs in Java, Scala, Python and R, and an optimized engine that supports general execution graphs. Currently [[Spark 1.5.0|https://github.com/aglahe/dsra-dcos/wiki/Using-Spark]] is staged for performer use. |
 |   |   |
 
+### Support APIs
+
 ### References
+
+1. Mesos Java API Tutorial - [[http://blog.zillabyte.com/2015/02/09/writing-mesos-framework-java/|http://blog.zillabyte.com/2015/02/09/writing-mesos-framework-java/]]
 
