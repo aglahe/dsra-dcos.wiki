@@ -24,15 +24,15 @@ To deploy a basic Python web server in Marathon, modify your parameters to mirro
 
 ![Figure 4](./marathon/marathon-deploy-python-application.png)
 
-XXXXX
+At any time, you can reference the screen with the deployment configuration. The instance can be stopped, updated and restarted through the Marathon interface. Another nice feature Marathon provides is the ability to track deployment configuration versions.
 
 ![Figure 5](./marathon/marathon-deployed-python-confguration.png)
 
-XXXXX
+If problems occur during the deployment, the Debug tab can be consulted for any errors.
 
 ![Figure 6](./marathon/marathon-deployed-pyton-debug.png)
 
-XXX
+The figure below shows 3 services deployed and running. Two utilizing docker images.
 
 ![Figure 7](./marathon/marathon-deployed-python-application.png)
 
