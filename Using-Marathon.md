@@ -15,12 +15,13 @@ The Marathon interface should be displayed and detail an applications it's curre
 
 The web interface provides a simple mechanism to deploy docker applications or run simple commands across the entire cluster. For more advanced deployments, Marathon provides a REST API that performers can use to interact with the system.
   
-### Simple Deployment Example
+### Deployment Dialog
   
-Marathon provides a basic interface to deploy long-running applications as docker containers on Mesos slaves or run commands across all machines in the cluster. Users specify the id, number of CPUs, megabytes of memory to consume, disk space, etc. Currently, there is basically no limit (except the limits of the machine) as to how large you can make it. Future deployments will focus on enabling security for deployments.                                                                                                                                                                                                                
-![Figure 3](./marathon/marathon-new-application.png)
+Marathon provides a basic interface to deploy long-running applications as docker containers on Mesos slaves or run commands across all machines in the cluster. Users specify the id, number of CPUs, megabytes of memory to consume, disk space, etc. Currently, there is basically no limit (except the limits of the machine) as to how large you can make it. Future deployments will focus on enabling security for deployments.                                                                                                                                                                                              ![Figure 3](./marathon/marathon-new-application.png)
 
-To deploy a basic Python web server in Marathon, modify your parameters to mirror the following instance:
+### Example - Deploying Python Web Server
+
+To deploy a basic Python web server in Marathon, press the "New App" button, and modify the deployment dialog with parameters to mirror the following instance:
 
 ![Figure 4](./marathon/marathon-deploy-python-application.png)
 
