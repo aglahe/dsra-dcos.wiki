@@ -17,7 +17,10 @@ The web interface provides a simple mechanism to deploy docker applications or r
   
 ### Deployment Dialog
   
-Marathon provides a basic interface to deploy long-running applications as docker containers on Mesos slaves or run commands across all machines in the cluster. Users specify the id, number of CPUs, megabytes of memory to consume, disk space, etc. Currently, there is basically no limit (except the limits of the machine) as to how large you can make it. Future deployments will focus on enabling security for deployments.                                                                                                                                                                                              ![Figure 3](./marathon/marathon-new-application.png)
+Marathon provides a basic interface to deploy long-running applications as docker containers on Mesos slaves or run commands across all machines in the cluster. Users specify the id, number of CPUs, megabytes of memory to consume, disk space, etc. Currently, there is basically no limit (except the limits of the machine) as to how large you can make it. Future deployments will 
+focus on enabling security to limit access to a user's own set of deployments.                                                                                         
+
+![Figure 3](./marathon/marathon-new-application.png)
 
 ### Example - Deploying Python Web Server
 
