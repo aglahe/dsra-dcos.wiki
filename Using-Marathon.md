@@ -26,7 +26,7 @@ To deploy a basic Python web server in Marathon, modify your parameters to mirro
 
 XXXXX
 
-![Figure 5](./marathon/marathon-deployed-python-configuration.png)
+![Figure 5](./marathon/marathon-deployed-python-confguration.png)
 
 XXXXX
 
