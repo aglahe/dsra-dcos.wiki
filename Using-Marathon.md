@@ -30,7 +30,7 @@ XXXXX
 
 XXXXX
 
-![Figure 6](./marathon/marathon-deployed-python-debug.png)
+![Figure 6](./marathon/marathon-deployed-pyton-debug.png)
 
 XXX
 
