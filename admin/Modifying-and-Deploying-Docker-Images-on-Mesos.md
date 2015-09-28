@@ -5,7 +5,7 @@ My experiment customizes mesosphere/mesos-dns with custom DNS setting stored in 
 First I created a file, Dockerfile, which details how to customize the image. I essentially copied the Dockerfile from mesosphere/mesos-dns and added the ADD line to store the configuration file in the same directory.
 
     FROM mesosphere/mesos-dns
-    MAINTAINER Matt Parker <matthew.parker@l-3com.com>
+    MAINTAINER Matt Parker <matthew.parker@nowhere.com>
     ADD config.json /
     EXPOSE 53
     CMD ["/usr/bin/mesos-dns"]
