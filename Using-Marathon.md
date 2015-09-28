@@ -22,6 +22,19 @@ Marathon provides a basic interface to deploy long-running applications as docke
 
 To deploy a basic Python web server in Marathon, modify your parameters to mirror the following instance:
 
-### Docker Deployment Example
+![Figure 4](./marathon/marathon-deploy-python-application.png)
+
+XXXXX
+
+![Figure 5](./marathon/marathon-deployed-python-configuration.png)
+
+XXXXX
+
+![Figure 6](./marathon/marathon-deployed-python-debug.png)
+
+XXX
+
+![Figure 7](./marathon/marathon-deployed-python-application.png)
+
 
 
