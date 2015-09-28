@@ -17,8 +17,7 @@ The web interface provides a simple mechanism to deploy docker applications or r
   
 ### Simple Deployment Example
   
-Marathon provides a basic interface to deploy simple applications or run commands on each machine in the cluster. Users specify the id, number of CPUs, megabytes of memory to consume, disk space, etc. Currently, there is basically no limit (except the limits of the machine) as to how large you can make it.
-                                                                                                                                                                                                                
+Marathon provides a basic interface to deploy long-running applications as docker containers on Mesos slaves or run commands across all machines in the cluster. Users specify the id, number of CPUs, megabytes of memory to consume, disk space, etc. Currently, there is basically no limit (except the limits of the machine) as to how large you can make it. Future deployments will focus on enabling security for deployments.                                                                                                                                                                                                                
 ![Figure 3](./marathon/marathon2.png)
 
 To deploy a basic Python web server in Marathon, modify your parameters to mirror the following instance:
