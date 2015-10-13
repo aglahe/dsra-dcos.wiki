@@ -1,6 +1,12 @@
+### Interacting with DSRA
+
+The system provides three primary ways of interacting with the system: Marathon, Mesos UI, and Vagrant. We have prepared a client that works with either Vagrant or Docker 1.8.
+
+![](./overview/system-overview.png "System Overview")
+
 ### VPN
 
-
+Prior to accessing the system, users must log into the DSRA VPN. Please contact system administrators concerning your login credentials.
 
 ### Vagrant
 
@@ -10,19 +16,7 @@ vagrant up
 ```
 The client provides users access to Fleet, etcd, Spark 1.5, Mesos, Kafka, MongoDB, Docker, Hadoop/HDFS, Go, and Python. In the future, software packages will be added/removed as the development team sees fit. 
 
-There is Vagrant client is the DSRA-DCOS codebase under /client. Users should download the codebase, switch to the client directory and type 
-```
-vagrant up
-```
-The client provides users access to Fleet, etcd, Spark 1.5, Mesos, Kafka, MongoDB, Docker, Hadoop/HDFS, Go, and Python. In the future, software packages will be added/removed as the development team sees fit. 
-
 ![](https://github.com/aglahe/dsra-dcos/tree/master/client "Vagrant Client")
-
-### Interacting with DSRA
-
-The system provides three primary ways of interacting with the system: Marathon, Mesos UI, and Vagrant. We have prepared a client that works with either Vagrant or Docker 1.8.
-
-![](./overview/system-overview.png "System Overview")
 
 ### Marathon
 
