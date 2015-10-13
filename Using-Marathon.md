@@ -13,7 +13,7 @@ The Marathon interface should be displayed and detail any applications it curren
 
 ![Figure 2](./marathon/marathon1.png)
 
-The web interface provides a simple mechanism to deploy docker applications or run simple commands across the entire cluster. For more advanced deployments, Marathon provides a ![REST API](https://mesosphere.github.io/marathon/docs/rest-api.html) that performers can use to interact with the system by making web service calls with complex JSON payloads.
+The web interface provides a simple mechanism to deploy docker applications or run simple commands across the entire cluster. For more advanced deployments, Marathon provides a [REST API](https://mesosphere.github.io/marathon/docs/rest-api.html) that performers can use to interact with the system by making web service calls with complex JSON payloads.
   
 ### Deployment Dialog
   
