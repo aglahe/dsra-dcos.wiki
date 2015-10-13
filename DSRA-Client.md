@@ -24,7 +24,11 @@ One of the primary tools users will have to deploy software onto the Mesos clust
 
 ### Mesos UI
 
-Currently, users will have access to the Mesos web interface, which provides an overview of all tasks being either launchd or run currently of the system. When failures occur, the system provides access to the failed process' sandbox, where users can inspect both the error and standard output logs. Tasks launched via Marathon or another Mesos framework, like Spark, are managed here.
+Currently, users will have access to the Mesos web interface, which provides an overview of all tasks being either launchd or run currently of the system. When failures occur, the system provides access to the failed process' sandbox, where users can inspect both the error and standard output logs. Tasks launched via Marathon or another Mesos framework, like Spark, are managed here. 
+
+### HDFS
+
+HDFS is used for high-availability data storage used in the other programs. Libraries to interact with the system have been deploy in the Vagrant image. 
 
 ### Private Docker Registry
 
