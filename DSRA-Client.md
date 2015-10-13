@@ -28,7 +28,7 @@ Currently, users will have access to the Mesos web interface, which provides an 
 
 ### HDFS
 
-HDFS is used for high-availability data storage used in the other programs. Libraries to interact with the system have been deploy in the Vagrant image. 
+HDFS is used for high-availability data storage used in the other programs. Libraries to interact with the system have been deploy in the Vagrant image. Hue will be deployed, allowing users to interact with the file system.
 
 ### Private Docker Registry
 
