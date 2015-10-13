@@ -10,17 +10,17 @@ Prior to accessing the system, users must log into the DSRA VPN. Please contact 
 
 ### Vagrant
 
-There is Vagrant client is the DSRA-DCOS codebase under /client. Users should download the codebase, switch to the client directory and type 
+There is Vagrant client in the DSRA-DCOS codebase under the /client subdirectory. Users should download the codebase, switch to the client directory and type 
 ```
 vagrant up
 ```
-The client provides users access to Fleet, etcd, Spark 1.5, Mesos, Kafka, MongoDB, Docker, Hadoop/HDFS, Go, and Python. In the future, software packages will be added/removed as the development team sees fit. 
+The client provides users access to Fleet, EtcD, Spark 1.5, Mesos, Docker, Hadoop/HDFS, Go, and Python. In the future, software packages will be added/removed as the development team sees fit. 
 
 ![](https://github.com/aglahe/dsra-dcos/tree/master/client "Vagrant Client")
 
 ### Marathon
 
-One of the primary tools users will have access to is Marathon. It is used to deploy long running processes on the system. Primarily it will be used to launch user-created docker containers. For more information on Marathon, please consult the this guide. Examples starting processes and deploying docker containers can be found here.
+One of the primary tools users will have to deploy software onto the Mesos cluster is Marathon. It is used to deploy long running processes on the system (i.e. web servers, databases, etc.). Primarily, it will be used to launch user-created docker containers. For more information on Marathon, please consult the this guide. Examples starting processes and deploying docker containers can be found in the [Marathon guide](https://mesosphere.github.io/marathon/docs/application-basics.html).
 
 ### Mesos UI
 
