@@ -20,7 +20,7 @@ The client provides users access to Fleet, EtcD, Spark 1.5, Mesos, Docker, Hadoo
 
 ### Marathon
 
-One of the primary tools users will have to deploy software onto the Mesos cluster is Marathon. It is used to deploy long running processes on the system (i.e. web servers, databases, etc.). Primarily, it will be used to launch user-created docker containers. For more information on Marathon, please consult the this guide. Examples starting processes and deploying docker containers can be found in the [Marathon guide](https://mesosphere.github.io/marathon/docs/application-basics.html).
+One of the primary tools users will have to deploy software onto the Mesos cluster is Marathon. It is used to deploy long running processes on the system (i.e. web servers, databases, etc.). Primarily, it will be used to launch user-created docker containers. For more information on Marathon, please consult the this guide. Examples starting processes and deploying docker containers can be found [here](https://github.com/aglahe/dsra-dcos/wiki/Using-Marathon) or in the [Marathon guide](https://mesosphere.github.io/marathon/docs/application-basics.html).
 
 ### Mesos UI
 
