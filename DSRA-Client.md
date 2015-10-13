@@ -26,4 +26,6 @@ One of the primary tools users will have to deploy software onto the Mesos clust
 
 Currently, users will have access to the Mesos web interface, which provides an overview of all tasks being either launchd or run currently of the system. When failures occur, the system provides access to the failed process' sandbox, where users can inspect both the error and standard output logs. Tasks launched via Marathon or another Mesos framework, like Spark, are managed here.
 
+### Private Docker Registry
 
+Our system provides a private docker registry (hub.dsra.local:5000), which can be used to stage docker images for use with Mesos or Marathon. Currently, the system stores various images related to the DSRA architectural components. If users would like to stage their own images, contact the administrator to setup a registry account.
