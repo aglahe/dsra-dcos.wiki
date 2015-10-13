@@ -7,7 +7,7 @@ marathon/
 in the browser address bar (see Figure 1). DNS will redirect your browser to the Marathon interface.
 
 ![Figure 1](./marathon/marathon0.png)
-<center>Figure1</center>
+->Figure1<-
 
 The Marathon interface should be displayed and detail any applications it currently manages (see Figure 2).
 
