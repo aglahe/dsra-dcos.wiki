@@ -18,5 +18,5 @@ There is Vagrant client is the DSRA-DCOS codebase under /client. Users should do
 ```
 vagrant up
 ```
-The client provides users access to fleetctl, etcd, spark 1.5, mesos, kafka, mongo, docker, hadoop, go, and python. In the future, software packages will be added/removed as the development team sees fit.
+The client provides users access to Fleet, etcd, Spark 1.5, Mesos, Kafka, MongoDB, Docker, Hadoop/HDFS, Go, and Python. In the future, software packages will be added/removed as the development team sees fit. 
 
