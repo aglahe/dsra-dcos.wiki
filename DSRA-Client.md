@@ -16,7 +16,7 @@ vagrant up
 ```
 The client provides users access to Fleet, EtcD, Spark 1.5, Mesos, Docker, Hadoop/HDFS, Go, and Python. In the future, software packages will be added/removed as the development team sees fit. 
 
-![](https://github.com/aglahe/dsra-dcos/tree/master/client "Vagrant Client")
+![Vagrant Client](https://github.com/aglahe/dsra-dcos/tree/master/client)
 
 ### Marathon
 
