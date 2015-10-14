@@ -4,4 +4,4 @@ Another tools available to users is the Mesos Web UI. Once a user is logged into
 ```
 mesos/
 ```
-in the browser will launch the interface.
+in the browser address bar, DNS will redirect you to the interface.
