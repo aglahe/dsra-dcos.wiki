@@ -9,8 +9,8 @@ Please contact DSRA administrators to setup your account.
 ### Certificate Installation
 
 The registry's cert must be installed where docker can access it. The [CA file](./admin/docker-registry.crt) must be stored client side at the following location, /etc/docker/cert.d/hub.dsra.local:5000/ca.crt. 
-`mkdir -p /etc/docker/cert.d/hub.dsra.local:5000`
-`sudo wget https://github.com/aglahe/dsra-dcos/wiki/admin/docker-registry.crt -O /etc/docker/cert.d/hub.dsra.local:5000/ca.crt`
+    mkdir -p /etc/docker/cert.d/hub.dsra.local:5000
+    sudo wget https://github.com/aglahe/dsra-dcos/wiki/admin/docker-registry.crt -O /etc/docker/cert.d/hub.dsra.local:5000/ca.crt
 If you are using the DSRA client, the certificate has been pre-installed on the system. If you install the cert yourself, the Docker client will need to be restarted for the changes to take effect
 
 ### Registry Login
