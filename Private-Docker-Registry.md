@@ -42,7 +42,7 @@ Docker 2 Registry supports a search service. Currently, this is not available an
 Images are created using a Dockerfile, which contains a series of [[docker specific commands|https://docs.docker.com/reference/builder/]] to build the image. A primary feature of Docker allows the builder to extend existing images found in public registries, like [[DockerHub|https://hub.docker.com]]. Once a file has been customized, the builder can run the following command to build the image detailed in a Dockerfile in the current directory and tag the image for storage in the private registry.
 
 ````
-    docker build -t hub.dsra.local:5000/[name] .
+    docker build -t hub.dsra.local:5000/[tag name][:version] .
 ````
 
 Once compiled, the builder can see the image stored in the local registry by running the following command:
@@ -57,7 +57,7 @@ This will show the image names with their associated identification numbers plus
 Once the image has been tagged, the image can be pushed to the registry.
 
 ```
-  docker push hub.dsra.local:5000/[tag name]
+  docker push hub.dsra.local:5000/[tag name][:version]
 ```
 
 ### Deploying Docker Images on Marathon
