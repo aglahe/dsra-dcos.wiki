@@ -10,13 +10,13 @@ Prior to accessing the system, users must log into the DSRA VPN. Please contact 
 
 ### Vagrant
 
-There is Vagrant client in the DSRA-DCOS codebase under the /client subdirectory. Users should download the codebase, switch to the client directory and type 
+There is [Vagrant client](https://github.com/aglahe/dsra-dcos/tree/master/client) in the DSRA-DCOS codebase under the /client subdirectory. Users should download the codebase, switch to the client directory and type 
 ```
 vagrant up
 ```
 The client provides users access to Fleet, EtcD, Spark 1.5, Mesos, Docker, Hadoop/HDFS, Go, and Python. In the future, software packages will be added/removed as the development team sees fit. 
 
-[Vagrant Client](https://github.com/aglahe/dsra-dcos/tree/master/client)
+
 
 ### Marathon
 
