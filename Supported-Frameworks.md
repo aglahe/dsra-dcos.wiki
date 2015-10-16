@@ -10,6 +10,14 @@ The following frameworks are currently supported on the DSRA Mesos cluster
 
 ### Support APIs
 
+Mesos provides a rich set of APIs to develop distributed applications. The allows performers to focus on the task of implementing their application as a distributed system, while Mesos takes care of all messy low-level processing details. It supports the following languages out of the box:
+
+* Java
+* Python
+* C++
+* Haskell
+* Go
+
 ### References
 
 The following tutorials depict how to use Mesos to build your own distributed processing framework
