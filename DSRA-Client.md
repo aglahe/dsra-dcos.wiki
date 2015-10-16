@@ -1,5 +1,3 @@
-### Interacting with DSRA
-
 The system provides three primary ways of interacting with the system: Marathon, Mesos UI, and Vagrant. We have prepared a client that works with Vagrant. Docker clients can be supported by request.
 
 ![](./overview/system-overview.png "System Overview")
