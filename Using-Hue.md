@@ -10,4 +10,6 @@ Once the login page is visible, use your VPN credentials to log into the system.
 
 ### Hue File Browser Window
 
+After logging into the system, select "Manage HDFS" icon highlighted in black to view the HDFS file system. From there you are free to manage your own files.
+
 ![](./hue/hue-02.png)
