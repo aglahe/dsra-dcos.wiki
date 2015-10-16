@@ -14,4 +14,4 @@ After logging into the system, select "Manage HDFS" icon highlighted in black to
 
 ![](./hue/hue-02.png)
 
-For detailed information on how to use Hue, see Cloudera's File Browser ![documentation](http://www.cloudera.com/content/www/en-us/documentation/archive/cdh/4-x/4-2-2/Hue-2-User-Guide/hue24.html).
+For detailed information on how to use Hue, see Cloudera's File Browser [documentation](http://www.cloudera.com/content/www/en-us/documentation/archive/cdh/4-x/4-2-2/Hue-2-User-Guide/hue24.html).
