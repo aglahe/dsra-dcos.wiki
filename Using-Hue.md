@@ -13,3 +13,5 @@ Once the login page is visible, use your DSRA VPN credentials to log into the sy
 After logging into the system, select "Manage HDFS" icon highlighted in black to view the HDFS file system. From there you are free to manage your own files.
 
 ![](./hue/hue-02.png)
+
+For detailed information on how to use Hue, see Cloudera's File Browser ![documentation](http://www.cloudera.com/content/www/en-us/documentation/archive/cdh/4-x/4-2-2/Hue-2-User-Guide/hue24.html).
