@@ -24,7 +24,7 @@ Currently, users will have access to the Mesos web interface, which provides an 
 
 ### Cloudera Hue
 
-HDFS is used for high-availability data storage used in the other programs. Libraries to interact with the system have been deploy in the Vagrant image. Hue will be deployed, allowing users to [interact]() with the file system.
+HDFS is used for high-availability data storage used in the other programs. Libraries to interact with the system have been deploy in the Vagrant image. Hue will be deployed, allowing users to [interact](./Using-Hue) with the file system.
 
 ### Private Docker Registry
 
