@@ -1,3 +1,5 @@
+![](http://gethue.com/wp-content/uploads/2014/03/hue_logo_retina.png)
+
 ### Description
 
 To interact with HDFS, DSRA provides access to Cloudera's Hue HDFS file browser. Access the Hue login screen by either typing hue.marathon.mesos in your browser's address bar, or access the page through the Marathon interface by selecting Hue's predetermined URL. 
