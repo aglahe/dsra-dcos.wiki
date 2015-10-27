@@ -24,5 +24,6 @@ The following tutorials depict how to use Mesos to build your own distributed pr
 1. Mesos Java API Tutorial - [[http://blog.zillabyte.com/2015/02/09/writing-mesos-framework-java/|http://blog.zillabyte.com/2015/02/09/writing-mesos-framework-java/]]
 2. How to Write Your Own Apache Mesos Framework - [[https://www.opencredo.com/2015/02/16/write-mesos-framework/| https://www.opencredo.com/2015/02/16/write-mesos-framework/]]
 3. Apache Mesos: Writing Your Own Custom Framework - [[http://www.javacodegeeks.com/2015/01/apache-mesos-writing-your-own-distributed-frameworks.html|http://www.javacodegeeks.com/2015/01/apache-mesos-writing-your-own-distributed-frameworks.html]]
+4. Apache Mesos - Writing Your Own Distributed Frameworks - [[http://www.javacodegeeks.com/2015/01/apache-mesos-writing-your-own-distributed-frameworks.html|http://www.javacodegeeks.com/2015/01/apache-mesos-writing-your-own-distributed-frameworks.html]]
 
 
