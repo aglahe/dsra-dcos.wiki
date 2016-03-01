@@ -24,7 +24,7 @@ If you are using the DSRA client, the certificate has been pre-installed on the 
 To test your registry credentials, you should be able to log into the server
 
 ````
-docker login hub.dsra.login:5000
+docker login hub.dsra.local:5000
 
 username: XXXXXXX
 password: XXXXX
