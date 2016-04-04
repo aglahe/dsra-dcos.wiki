@@ -9,5 +9,5 @@ Using sub-volumes we can make a sub-volume under the /var/lib/docker/volumes DIR
 ```
 sudo mkdir -p /mesos
 sudo btrfs subvolume create /var/lib/docker/volumes/mesos-work-dir
-sudo mount -o subvol=mesos-work-dir /dev/sdb /mesos 
+sudo mount -o subvol=mesos-work-dir /dev/sdb /tmp/mesos 
 ```
