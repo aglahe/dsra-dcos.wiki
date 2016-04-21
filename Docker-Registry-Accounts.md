@@ -1,5 +1,3 @@
-# Docker Registry Accounts
-
 ## Adding a user account
 
 The Private Docker Registry runs as a Docker service on Hub.
