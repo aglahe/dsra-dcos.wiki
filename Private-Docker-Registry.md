@@ -1,10 +1,6 @@
 A private docker registry was established to store docker images for deployment onto the Mesos 
 using Marathon on the internal network. This registry is also available to performers.
 
-### Credentials
-
-Prior to using the registry, performers will need a user account to log into the registry server.
-Please contact DSRA administrators to setup your account.
 
 ### Certificate Installation
 
@@ -19,23 +15,11 @@ sudo wget https://github.com/aglahe/dsra-dcos/wiki/admin/docker-registry.crt -O 
 ````
 If you are using the DSRA client, the certificate has been pre-installed on the system. If you install the cert yourself, the Docker client will need to be restarted for the changes to take effect
 
-### Registry Login
 
-To test your registry credentials, you should be able to log into the server
 
-````
-docker login hub.dsra.local:5000
+### List Registry
 
-username: XXXXXXX
-password: XXXXX
-email: [blank]
-````
-
-The server should respond with a successful login attempt.
-
-### Search Registry
-
-Docker 2 Registry supports a search service. Currently, this is not available and being addressed by system administrators.
+https://hub.dsra.local:5000/v2/_catalog
 
 ### Building and Tagging Images
 
